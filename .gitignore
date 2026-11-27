@@ -5,6 +5,8 @@ __pycache__/
 
 # C extensions
 *.so
+.vscode
+.*
 
 # Distribution / packaging
 .Python
@@ -153,6 +155,7 @@ activemq-data/
 .env
 .envrc
 .venv
+.venv314
 env/
 venv/
 ENV/
@@ -221,3 +224,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+src/
